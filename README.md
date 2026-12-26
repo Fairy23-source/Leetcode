@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Fairy23-source/Leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Fairy23-source/Leetcode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Fairy23-source/Leetcode/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/Fairy23-source/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Fairy23-source/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/Fairy23-source/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Fairy23-source/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Fairy23-source/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Fairy23-source/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Fairy23-source/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/Fairy23-source/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Fairy23-source/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Fairy23-source/Leetcode/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/Fairy23-source/Leetcode/tree/master/0264-ugly-number-ii) |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Fairy23-source/Leetcode/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/Fairy23-source/Leetcode/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/Fairy23-source/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Fairy23-source/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
